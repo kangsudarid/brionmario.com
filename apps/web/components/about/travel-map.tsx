@@ -17,8 +17,8 @@ type WorldTopology = Topology<{ countries: GeometryCollection }>
 const ACCENT = "#FF5C35"
 const HOME = {
   iso: "144",
-  name: "Sri Lanka",
-  label: "Colombo",
+  name: "Jawa Timur",
+  label: "Indonesia",
   lat: 6.93,
   lng: 79.86,
 }
