@@ -6,10 +6,10 @@ export interface SocialLink {
 }
 
 export const socialLinks: SocialLink[] = [
-  { key: "github",      label: "GitHub",      url: "https://github.com/brionmario",                       show: true },
+  { key: "github",      label: "GitHub",      url: "https://github.com/kangsudarid",                       show: true },
   { key: "linkedin",    label: "LinkedIn",     url: "https://www.linkedin.com/in/brionmario",              show: true },
   { key: "x",          label: "X / Twitter",  url: "https://x.com/brion_mario",                          show: true },
-  { key: "medium",     label: "Medium",       url: "https://medium.com/@brionmario",                      show: true },
+  { key: "medium",     label: "Medium",       url: "https://medium.com/@terateinka",                      show: true },
   { key: "researchgate", label: "ResearchGate", url: "https://www.researchgate.net/profile/Brion-Mario", show: true },
 ]
 
