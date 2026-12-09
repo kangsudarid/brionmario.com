@@ -54,7 +54,7 @@ Karena Astro menghasilkan halaman berupa HTML sejak dari awal (dari server), per
 Astro memiliki fitur bawaan yang sangat baik untuk mengelola konten berbasis teks (Markdown atau MDX). Ini menjadikannya pilihan sempurna untuk situs web berbasis konten seperti blog, dokumentasi, maupun portofolio.
 
 ## Hosting di Cloudflare
-![cloudflare pages](./assets/pages.png.jpg)
+
 Karena di Cloudflare ini sangatlah gampang di operasikan jadi saya untuk hosting blog saya di Cloudfare ini ditambah lagi fitur yang free. 
 
 Ada alternatif lain apabila kalian kesulitan menggunakan cloudflare ini seperti :
