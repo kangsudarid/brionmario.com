@@ -31,7 +31,7 @@ const jetbrainsMono = JetBrains_Mono({
 
 export const metadata: Metadata = {
   title: {
-    default: "Brion Mario",
+    default: "Blog Kang Sudar",
     template: "%s | Brion Mario",
   },
   description:
@@ -40,8 +40,8 @@ export const metadata: Metadata = {
     type: "website",
     locale: "en_US",
     url: "https://brionmario.com",
-    siteName: "Brion Mario",
-    title: "Brion Mario",
+    siteName: "Blog Kang Sudar",
+    title: "Kang Sudar",
     description:
       "Fullstack Engineer. Open Source. Security Research.",
     images: [
@@ -49,7 +49,7 @@ export const metadata: Metadata = {
         url: "https://avatars.githubusercontent.com/brionmario?v=4&s=1200",
         width: 1200,
         height: 630,
-        alt: "Brion Mario",
+        alt: "Kang Sudar",
       },
     ],
   },
