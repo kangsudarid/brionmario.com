@@ -1,6 +1,6 @@
-export const bio = `I'm a Fullstack Engineer with 6+ years of experience building scalable, high-performant, and secure software solutions. I'm deeply passionate about open source, identity & access management, and creating developer-friendly tools that make security accessible.
+export const bio = `Perkenalkan saya blogger asal lamongan, Jawa Timur, Indonesia saya sudah mulai ngeblog hampir 10+ Tahun.
 
-Currently, I contribute to projects like Asgardeo and Choreo Identity Server, working at the intersection of security engineering and developer experience. When I'm not writing code, I share what I learn through writing, speaking at meetups, and publishing research.`
+Awal memulai ngeblog adalah pada tahun 2015 yang mana ngenlog masih menggunakan blogger, setelah itu pindah ke wordpress akan tetapi di wordpress harus ada biaya tambahan yaitu hosting akhir nya saya berhenti ngeblog. Mulai aktif ngeblog lagi pada tahun 2017 yang mana blog nya masih aktif sampai saat ini dan di beli teman saya yang ada di jogjakarta.`
 
 export interface ExperienceRole {
   title: string
