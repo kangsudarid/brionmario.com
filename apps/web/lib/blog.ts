@@ -15,7 +15,7 @@ type CustomItem = {
   "media:content": { $: { url: string } }
 }
 
-const MEDIUM_RSS = "https://medium.com/feed/@brionmario"
+const MEDIUM_RSS = "https://medium.com/feed/@terateinka"
 
 export async function fetchMediumPosts(limit = 6): Promise<BlogPost[]> {
   try {
