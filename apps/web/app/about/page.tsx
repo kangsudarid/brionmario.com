@@ -28,7 +28,7 @@ export default function AboutPage() {
         <HeroPhotos className="pointer-events-none absolute inset-y-0 right-[max(-7rem,calc(50%-50vw))] w-[min(94vw,560px)] opacity-45 md:w-[min(62%,720px)] md:opacity-80 md:dark:opacity-100" />
 
         <p className="relative z-10 m-0 max-w-[600px] pt-[clamp(8rem,20vw,14rem)] pb-6 text-[clamp(1.35rem,3vw,2.1rem)] leading-[1.45] text-pretty md:max-w-[660px] md:pb-8 xl:max-w-[720px]">
-          Perkenalkan Nama saya sudarmanto, atau orang memanggil saya sudar saya tinggal di pelosok desa di daerah lamongan yaitu Desa Kedungmentawar Kecamatan Ngimbang, Kabupaten Lamongan.
+          Perkenalkan Nama saya sudarmanto,
         </p>
       </section>
 
