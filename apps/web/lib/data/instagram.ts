@@ -29,8 +29,8 @@ export interface InstagramAccount {
 export const instagramAccounts: InstagramAccount[] = [
   {
     handle: "@brionmario",
-    url: "https://www.instagram.com/brionmario/",
-    archiveUrl: "https://www.instagram.com/brionmario/reels/",
+    url: "https://www.instagram.com/sudarblogger/",
+    archiveUrl: "https://www.instagram.com/sudarblogger/reels/",
     archiveLabel: "All reels",
     label: "Photography",
     note: "Cameras, street light and the occasional accidental portrait.",
@@ -75,8 +75,8 @@ export const instagramAccounts: InstagramAccount[] = [
   },
   {
     handle: "@hungry.dude.dudette",
-    url: "https://www.instagram.com/hungry.dude.dudette/",
-    archiveUrl: "https://www.instagram.com/hungry.dude.dudette/reels/",
+    url: "https://www.instagram.com/20.22sh/",
+    archiveUrl: "https://www.instagram.com/20.22sh/reels/",
     archiveLabel: "All reels",
     label: "Food diary",
     note: "Two people, a lot of plates. Our running food diary.",
