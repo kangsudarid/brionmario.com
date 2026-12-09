@@ -4,8 +4,8 @@ import { SocialIcon } from "@/components/icons/social-icon"
 import { FooterEmail } from "@/components/layout/footer-email"
 import { socialLinks } from "@/lib/data/socials"
 
-const EMAIL = "brionbmp@gmail.com"
-const SOURCE_URL = "https://github.com/brionmario/brionmario.com"
+const EMAIL = "terateinka@gmail.com"
+const SOURCE_URL = "https://github.com/kangsudarid"
 
 export function SiteFooter() {
   return (
@@ -33,7 +33,7 @@ export function SiteFooter() {
       </div>
 
       <div className="eyebrow mx-auto mt-9 flex max-w-[1800px] flex-wrap items-center justify-between gap-x-6 gap-y-2 text-faint">
-        <span>© {new Date().getFullYear()} Brion Mario</span>
+        <span>© 2017 - {new Date().getFullYear()} Kang Sudar</span>
         <div className="flex flex-wrap items-center gap-x-[18px] gap-y-2">
           <Link
             href="/privacy"
@@ -53,7 +53,7 @@ export function SiteFooter() {
             Source
           </a>
         </div>
-        <span>Colombo, Sri Lanka</span>
+        <span>Lamongan, Jawa Timur</span>
       </div>
     </footer>
   )
