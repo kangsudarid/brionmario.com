@@ -28,10 +28,7 @@ export default function AboutPage() {
         <HeroPhotos className="pointer-events-none absolute inset-y-0 right-[max(-7rem,calc(50%-50vw))] w-[min(94vw,560px)] opacity-45 md:w-[min(62%,720px)] md:opacity-80 md:dark:opacity-100" />
 
         <p className="relative z-10 m-0 max-w-[600px] pt-[clamp(8rem,20vw,14rem)] pb-6 text-[clamp(1.35rem,3vw,2.1rem)] leading-[1.45] text-pretty md:max-w-[660px] md:pb-8 xl:max-w-[720px]">
-          I&rsquo;m a fullstack engineer with{" "}
-          <strong className="font-semibold">6+ years</strong> building scalable,
-          high-performant and secure software, most of it in identity and
-          access management.
+          Perkenalkan Nama saya sudarmanto, atau orang memanggil saya sudar saya tinggal di pelosok desa di daerah lamongan yaitu Desa Kedungmentawar Kecamatan Ngimbang, Kabupaten Lamongan.
         </p>
       </section>
 
@@ -42,11 +39,17 @@ export default function AboutPage() {
             closedLabel="See the timeline"
             lead={
               <>
-                Today I lead frontend work at Choreo Labs (formerly WSO2) on
-                Asgardeo and Choreo Identity Server, where security engineering
-                meets developer experience.
-                Before that it was Zone24x7, and before that a couple of very
-                different jobs in London.
+                Tentu bagi kalian blogger itu apa, gunanya buat apa dan bisa mendapatkan uang dari blogger, bagi orang awam mungkin platfrom blogger ini tidak lah berguna amat di kalian, beda kalau kalian sudah terjun di dunia blogger ini tentu blogger adalah sebuah platfrom ngeblog yang di sediakan oleh google bagi blog pemula.
+
+Awal saya mengenal blogger pada tahun 2013 yang mana itu ada tugas sekolah yang harus membuat blog pribadi, dari situ saya mulai belajar mengenai dunia perbloggingan.
+
+tidak hanya belajar menulis akan tetapi kalian harus belajar mengenai HTML, CSS dan Javascript supaya blog kalian bisa dioprek menjadi lebih indah lagi tampilan blog nya.
+
+dengan blog yang indah tentu akan membuat para pengunjung yang datang akan semakin betah dan penasaran, akan tetapi konten lah nomor satu nya.
+
+Apabila kalian ingin menghubungi saya bisa melalui kontak di blog saya ini misal nya mau ajak ngopi, atau berbicara tentang dunia blogger dan menulis siap di celling.
+
+selain menulis di blog saya juga aktif di editing video, dan youtube pada bulan kemaren alhamdulillah bisa menjadi bagian dari Creator Capcut dimana kalian bisa membuat template dan mendapatkan penghasilan dari sana.
               </>
             }
           >
@@ -79,42 +82,6 @@ export default function AboutPage() {
               </div>
             ))}
           </Disclosure>
-
-          <Disclosure
-            openLabel="Hide the list"
-            closedLabel="See the list"
-            lead={
-              <>
-                Somewhere along the way I picked up a First Class degree from
-                Westminster and a small pile of hackathon and award silverware.
-              </>
-            }
-          >
-            {honors.map((honor) => (
-              <div
-                key={honor.id}
-                className="grid grid-cols-1 gap-x-10 gap-y-2 border-b border-border py-7 last:border-b-0 md:grid-cols-[150px_minmax(0,1fr)]"
-              >
-                <span className="meta pt-0.5 text-muted-foreground">
-                  {honor.date}
-                </span>
-                <div>
-                  <h3 className="m-0 text-[17px] leading-[1.4] font-medium text-pretty">
-                    {honor.title}
-                  </h3>
-                  <p className="meta mt-1.5 text-muted-foreground">
-                    {honor.issuer}
-                  </p>
-                </div>
-              </div>
-            ))}
-          </Disclosure>
-
-          <p className="mt-7 text-[17px] leading-[1.75] text-pretty text-muted-foreground">
-            Away from the keyboard I&rsquo;m a part-time reel creator &mdash;
-            usually behind a camera, eating my way through a city with my wife,
-            or planning the next trip.
-          </p>
         </div>
       </section>
 
