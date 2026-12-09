@@ -55,7 +55,7 @@ export function HeroImmersive() {
       {/* Grayscale portrait blended into the canvas and faded out at the bottom. */}
       <div className="relative mt-10 w-[400px] max-w-[86vw] [mask-image:linear-gradient(to_bottom,black_55%,transparent_100%)] mix-blend-multiply grayscale [-webkit-mask-image:linear-gradient(to_bottom,black_55%,transparent_100%)] dark:mix-blend-lighten">
         <Image
-          src="/images/people/brion-headshot.png"
+          src="/images/people/sudar-web.png"
           alt="Brion Mario"
           width={542}
           height={586}
