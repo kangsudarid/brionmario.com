@@ -87,7 +87,7 @@ export default async function BlogPostPage({ params }: Props) {
           <MetaItem icon={Calendar}>
             {post.day}, {post.year}
           </MetaItem>
-          <MetaItem icon={User}>Brion Mario</MetaItem>
+          <MetaItem icon={User}>Kang Sudar</MetaItem>
           {post.readingTime && (
             <MetaItem icon={Clock}>{post.readingTime}</MetaItem>
           )}
@@ -112,7 +112,7 @@ export default async function BlogPostPage({ params }: Props) {
             {post.topic} · {post.year}
           </span>
           <a
-            href="https://medium.com/@brionmario"
+            href="https://medium.com/@terateinka"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center gap-1.5 text-foreground transition-colors hover:text-primary"
