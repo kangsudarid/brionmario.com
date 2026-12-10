@@ -32,14 +32,14 @@ const jetbrainsMono = JetBrains_Mono({
 export const metadata: Metadata = {
   title: {
     default: "Blog Kang Sudar",
-    template: "%s | Brion Mario",
+    template: "%s | Kang Sudar",
   },
   description:
     "Fullstack Engineer with 6+ years of experience building scalable, secure software. Open source contributor, speaker, and security researcher.",
   openGraph: {
     type: "website",
     locale: "en_US",
-    url: "https://brionmario.com",
+    url: "https://www.sudar.web.id",
     siteName: "Blog Kang Sudar",
     title: "Kang Sudar",
     description:
