@@ -3,7 +3,7 @@ const nextConfig = {
   transpilePackages: ["@workspace/ui"],
   images: {
     remotePatterns: [
-      { protocol: "https", hostname: "brionmario.com" },
+      { protocol: "https", hostname: "sudar.web.id" },
       { protocol: "https", hostname: "miro.medium.com" },
       { protocol: "https", hostname: "cdn-images-1.medium.com" },
       { protocol: "https", hostname: "avatars.githubusercontent.com" },
